@@ -1,7 +1,7 @@
 {
   "version": 2,
   "hofname": "Zickenstall",
-  "letzte_berechnung": "2026-11-29T07:15:00+01:00",
+  "letzte_berechnung": "2026-11-29T19:10:00+01:00",
   "letzte_meldung": {
     "S-02": "2026-11-29",
     "S-03": "2026-11-29"
@@ -138,7 +138,7 @@
         "laune": 55,
         "energie": 40
       },
-      "stimmung": "Triefnass vom Teich, Gerda hat wieder gekniffen. Beleidigt, aber unverbesserlich.",
+      "stimmung": "Beleidigt, weil Gerda ihn wieder gekniffen hat. Bellt den Mond an.",
       "ort": "hof",
       "plan": []
     },
@@ -245,6 +245,16 @@
     "S-05": null
   },
   "tagebuch": [
+    {
+      "zeit": "2026-11-29T19:10:00+01:00",
+      "wer": "Hof",
+      "text": "Abendrunde, Sonntag, frostig und trocken: Keine neuen Pläne, keine Pflegezüge. Bella streikt weiter im Stall, der Mäher brummelt im Schuppen, Manni glänzt in der Garage, Gerda thront am Teich, Lipa wartet bierlos im hohlen Baum. Neue Werte gibt es erst morgen früh."
+    },
+    {
+      "zeit": "2026-11-29T19:10:00+01:00",
+      "wer": "Paul",
+      "text": "Paul hat am Abend versucht, Gerdas Schal zu stibitzen, und wurde von ihr in den Hintern gekniffen. Danach hat er beleidigt den Mond angebellt. Keine Wirkung, nur peinlich."
+    },
     {
       "zeit": "2026-11-29T07:15:00+01:00",
       "wer": "Hof",
@@ -534,16 +544,6 @@
       "zeit": "2026-11-16T19:10:00+01:00",
       "wer": "Julian (S-03)",
       "text": "Der Mäher wurde gelobt (laune +5), geputzt und abgeschmiert (zustand 100, laune +10) und ist jetzt in Bestlaune. Morgen soll er Große Wiese und Koppel mähen, Benzin reicht für beide. Das Gras ist allerdings noch kurz, er brummelt, es lohne kaum."
-    },
-    {
-      "zeit": "2026-11-16T19:10:00+01:00",
-      "wer": "Hof",
-      "text": "Abendrunde, frostig und trocken. Bella steht ohne Plan im Stall (satt 16, laune 0, pflege 10) und streikt im Stroh, Manni glänzt in der Garage, Gerda thront am Teich, Lipa sitzt bierlos im hohlen Baum. Paul hat seinen Schwanz gejagt, ist umgekippt und schläft im Korb. Eine Bitte um Dauerbefehle für Bella liegt bei Max."
-    },
-    {
-      "zeit": "2026-11-16T07:12:00+01:00",
-      "wer": "Hof",
-      "text": "Neuer Tag, frostig und trocken. Niemand außer Justus hat sich gemeldet. Bella steht ohne Plan im Stall (satt 26, laune 5, pflege 15) und ist schwer beleidigt, der Mäher brummelt im Schuppen (laune 31), Lipa sitzt bierlos im hohlen Baum. Paul ist in den Teich gesprungen, Gerda hat ihn dafür in den Hintern gekniffen, danach hat er sich beleidigt im Kreis gedreht. Seit Mittwoch hat sich niemand um Bella gekümmert."
     }
   ],
   "antraege": [
