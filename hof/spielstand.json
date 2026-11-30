@@ -1,10 +1,10 @@
 {
   "version": 2,
   "hofname": "Zickenstall",
-  "letzte_berechnung": "2026-11-29T19:10:00+01:00",
+  "letzte_berechnung": "2026-11-30T07:15:00+01:00",
   "letzte_meldung": {
-    "S-02": "2026-11-29",
-    "S-03": "2026-11-29"
+    "S-02": "2026-11-30",
+    "S-03": "2026-11-30"
   },
   "taler": 50,
   "vorraete": {
@@ -51,10 +51,10 @@
   ],
   "flaechen": {
     "w-grosse-wiese": {
-      "gras": 34
+      "gras": 36
     },
     "w-koppel": {
-      "gras": 28
+      "gras": 30
     },
     "bachwiese": {
       "gras": 100
@@ -76,7 +76,7 @@
       "matsch": 80
     },
     "huegel": {
-      "gras": 99
+      "gras": 100
     },
     "acker": {
       "zustand": "brach"
@@ -116,7 +116,7 @@
         "benzin": 20,
         "oel": 70,
         "messer": 50,
-        "zustand": 76,
+        "zustand": 73,
         "laune": 0
       },
       "stimmung": "Brummelt im Schuppen, Laune im Keller (0), Tank knapp (benzin 20), Messer stumpf (50). Er springt so nicht an.",
@@ -138,7 +138,7 @@
         "laune": 55,
         "energie": 40
       },
-      "stimmung": "Beleidigt, weil Gerda ihn wieder gekniffen hat. Bellt den Mond an.",
+      "stimmung": "Hat am Morgen Bellas Stalltür beschnüffelt und ist gegen den Futtertrog gelaufen.",
       "ort": "hof",
       "plan": []
     },
@@ -151,11 +151,11 @@
       "beschreibung": "Rostiger, tiefergelegter Opel Manta mit Fuchsschwanz an der Antenne, Spoiler und viel zu lauter Hupe. Ein Proll mit Herz: hält sich für das schönste Auto im Dorf und will ständig bewundert werden. Ein Kratzer im Lack ruiniert ihm den Tag.",
       "werte": {
         "benzin": 60,
-        "politur": 71,
-        "bewunderung": 100,
-        "zustand": 76
+        "politur": 66,
+        "bewunderung": 90,
+        "zustand": 73
       },
-      "stimmung": "Steht in der Garage, frisch gelobt: Bewunderung 100, Politur 71. Der Fuchsschwanz wippt selbstzufrieden.",
+      "stimmung": "Steht in der Garage, Bewunderung 90, Politur 66. Der Fuchsschwanz wippt noch selbstzufrieden.",
       "ort": "dorf",
       "zuhause": "Garage Justus",
       "zuhause_punkt": [
@@ -180,11 +180,11 @@
       "halter": "S-04",
       "beschreibung": "Weiße Hausgans mit braun-weißem St.-Pauli-Schal. Laut, gierig und überzeugt, dass ihr der Teich gehört. Hält sich für eine knallharte Geschäftsfrau und Paul mit seinem HSV-Lätzchen für ihren Todfeind.",
       "werte": {
-        "satt": 68,
-        "wasser": 90,
-        "ruhm": 100
+        "satt": 53,
+        "wasser": 70,
+        "ruhm": 90
       },
-      "stimmung": "Satt 68, wasser 90, ruhm 100. Hat geplanscht, Schal bewundert und ist unerträglich zufrieden.",
+      "stimmung": "Satt 53, wasser 70, ruhm 90. Thront am Teich und wartet auf Bewunderung.",
       "ort": "teich",
       "zuhause": "Hütte am Teich",
       "zuhause_punkt": [
@@ -245,6 +245,16 @@
     "S-05": null
   },
   "tagebuch": [
+    {
+      "zeit": "2026-11-30T07:15:00+01:00",
+      "wer": "Hof",
+      "text": "Neuer Tag, Montag, frostig und trocken. Bella streikt weiter im Stall (alle Werte 0), der Mäher brummelt im Schuppen (laune 0, benzin 20), Gerda wartet am Teich auf Bewunderung (ruhm 90), Manni glänzt in der Garage (bewunderung 90), Lipa sitzt bierlos im hohlen Baum. Das Gras wächst im Frost nur zäh."
+    },
+    {
+      "zeit": "2026-11-30T07:15:00+01:00",
+      "wer": "Paul",
+      "text": "Paul wollte am Morgen Bellas Stalltür beschnüffeln, ist vor lauter Pferdegeruch gegen den Futtertrog gelaufen und hat danach seinen Schwanz gejagt. Keine Wirkung, nur peinlich."
+    },
     {
       "zeit": "2026-11-29T19:10:00+01:00",
       "wer": "Hof",
@@ -534,16 +544,6 @@
       "zeit": "2026-11-17T07:12:00+01:00",
       "wer": "Justus (S-04)",
       "text": "Gerda hat ihren Schal bewundern lassen (ruhm 100), Manni wurde in der Garage gelobt (bewunderung 100). Kein St. Pauli im Spiel, Paul geht leer aus."
-    },
-    {
-      "zeit": "2026-11-17T07:12:00+01:00",
-      "wer": "Hof",
-      "text": "Neuer Tag, frostig und trocken. Bella liegt ohne Plan im Stall (satt 6, laune 0, pflege 5) und streikt im Stroh, seit Mittwoch hat sich niemand um sie gekümmert. Der Mäher glänzt im Schuppen und freut sich auf heute Abend, Lipa sitzt bierlos im hohlen Baum. Paul ist in den Teich gesprungen, Gerda hat ihn dafür in den Hintern gekniffen, danach hat er sich beleidigt im Kreis gedreht."
-    },
-    {
-      "zeit": "2026-11-16T19:10:00+01:00",
-      "wer": "Julian (S-03)",
-      "text": "Der Mäher wurde gelobt (laune +5), geputzt und abgeschmiert (zustand 100, laune +10) und ist jetzt in Bestlaune. Morgen soll er Große Wiese und Koppel mähen, Benzin reicht für beide. Das Gras ist allerdings noch kurz, er brummelt, es lohne kaum."
     }
   ],
   "antraege": [
@@ -637,7 +637,7 @@
   ],
   "welt": {
     "fluss": "normal",
-    "wetter": "frostig, trocken, klarer Sonntagmorgen",
+    "wetter": "frostig, trocken, klarer Montagmorgen",
     "woche": 1
   },
   "hofbauer": {
